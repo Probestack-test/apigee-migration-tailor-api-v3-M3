@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest name="manifest">
+    <Policies>
+        <VersionInfo resourceName="AssignMessage.SetConsumerName" version="SHA-512:c684935d551a658fe97b2f3afcca2aa62ba7f265a66182ae7787d1b820a23934705ebd12a7f18ea2897dfa5e78d7407985e95e713849f14bdae95215ab6fe120"/>
+        <VersionInfo resourceName="remove-query-param-apikey" version="SHA-512:bebd2e662024f852231175e62f9aa7367aec21aa9ab4541f19e85d7d0f5d8dabe69cd2aea0ef00676549e0e7867693a907b8f661a0a7a4773587fd135a3b5f09"/>
+        <VersionInfo resourceName="verify-api-key" version="SHA-512:f50bda3fb8004531dbaf802e042ee6575c40cec7a979962b81ec38c7de9f78de308e704faa3afa45d17fde1126c1f057a062b64f687c073478c70f0241e155e5"/>
+    </Policies>
+    <ProxyEndpoints>
+        <VersionInfo resourceName="default" version="SHA-512:7051601e18e731eef343a6c14d8f0a72d115596bf3fe133314ed3ed7a84c28eed589a26db28dc876c0a9950e02a1207f58a96a451b9c3f7100c79485b6de01e0"/>
+    </ProxyEndpoints>
+    <Resources/>
+    <SharedFlows/>
+    <TargetEndpoints>
+        <VersionInfo resourceName="default" version="SHA-512:6d37e720cd9ccd5db85823ead30ee9cd731868f80c7dfa6af3664a9316baa101d98e285f9a2e416f2057a7437a14ccd85f2136df9dc7ebeef3c21d24646e3041"/>
+    </TargetEndpoints>
+</Manifest>
